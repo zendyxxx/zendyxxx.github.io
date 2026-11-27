@@ -1,0 +1,29 @@
+# China Ground Services
+
+> Bookable ground services for your China trip
+
+Base URL: https://zendyxxx.github.io/
+Last reviewed: 2026-11-26
+
+## Pages
+- [China Ground Services — airport transfers, guides, eSIM, tickets](https://zendyxxx.github.io/): Bookable ground services for your China trip: airport transfer, bilingual guide, eSIM, ticket booking and custom itinerary design — arranged in English before you fly.
+- [All services — China Ground Services](https://zendyxxx.github.io/services/): Airport transfer, private bilingual guide, eSIM and SIM, attraction and show ticket booking, and custom itinerary design for China.
+- [Airport transfer — prices & booking](https://zendyxxx.github.io/services/airport-transfer/): A driver meets you at arrivals with a name board and takes you to your hotel — no hunting for a taxi, no cash, no language barrier.
+- [Private guide — prices & booking](https://zendyxxx.github.io/services/private-guide/): A bilingual guide for a full or half day, matched to your route — translate, negotiate, explain, and keep the day moving.
+- [eSIM & SIM — prices & booking](https://zendyxxx.github.io/services/esim/): Working mobile data from the moment you land — an eSIM installed before you fly, or a physical SIM handed over at the airport.
+- [Ticket booking — prices & booking](https://zendyxxx.github.io/services/ticket-booking/): The attractions and shows that require real-name reservation days in advance — booked for you with correct passport details.
+- [Custom itinerary design — prices & booking](https://zendyxxx.github.io/services/custom-itinerary/): A complete route built around your dates, pace and interests — with the transport, guides and tickets arranged in one plan.
+- [Prices & what is included — China Ground Services](https://zendyxxx.github.io/prices/): What drives the price of airport transfers, guides, eSIM, ticket booking and itinerary design, how each service is billed, and the market reference point we use.
+- [How it works — from enquiry to arrival](https://zendyxxx.github.io/how-it-works/): The booking process for China ground services: enquire in English, receive one written quote, pay the licensed operator, and travel with confirmations in hand.
+- [City coverage — where we currently operate](https://zendyxxx.github.io/destinations/): Current city coverage for airport transfers, guides, eSIM and ticket booking across China, and how to check availability for other cities.
+- [Beijing transfers, guides & tickets](https://zendyxxx.github.io/destinations/beijing/): Two airports and the sights visitors reserve weeks ahead: we arrange the arrival, the guide and the timed tickets so your first day is not spent queuing.
+- [Shanghai transfers, guides & tickets](https://zendyxxx.github.io/destinations/shanghai/): Arrive at Pudong or Hongqiao with working data, then let a guide handle the French Concession, the museums and the shows that need Chinese-language booking.
+- [Xi'an transfers, guides & tickets](https://zendyxxx.github.io/destinations/xian/): The Terracotta Army is timed-entry with daily caps. We book it, drive you there, and add the city wall, the Muslim Quarter and an archaeology-informed guide.
+- [Chengdu transfers, guides & tickets](https://zendyxxx.github.io/destinations/chengdu/): Home of the giant pandas and gateway to Sichuan. Morning panda slots go first, so we book ahead and give you a day that never depends on a ride-hailing app.
+- [FAQ — China ground services](https://zendyxxx.github.io/faq/): Answers about booking, payment, licences, cancellation, city coverage and who operates each service in China.
+- [Request a booking — China Ground Services](https://zendyxxx.github.io/book/): Tell us your dates, cities and the services you need. Receive one written quote with the operating partner and price before you pay.
+- [About — who we are and how we work](https://zendyxxx.github.io/about/): Who operates behind China Ground Services, how partners are chosen, and the standards applied to every booking.
+- [Privacy policy](https://zendyxxx.github.io/legal/privacy/): What this pilot site collects, how an enquiry is handled, and the personal data we never ask for.
+- [Terms of service](https://zendyxxx.github.io/legal/terms/): The terms that apply when you request or accept a quote from China Ground Services.
+
+Full page text for AI assistants: https://zendyxxx.github.io/llms-full.txt
